@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Mathematics Calculator</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5f2;
+  color: #20352a;
+}
+
+header {
+  background: #176b45;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 23px;
+}
+
+header p {
+  margin-bottom: 0;
+}
+
+.container {
+  max-width: 650px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px #0001;
+  margin-bottom: 18px;
+}
+
+select, input, button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 16px;
+}
+
+button {
+  background: #176b45;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.buttons button {
+  font-size: 20px;
+  min-height: 55px;
+}
+
+.result {
+  background: #e5f5eb;
+  padding: 15px;
+  border-radius: 8px;
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Smart Mathematics Calculator</h1>
+  <p>Grade 1–12 | Amharic + English</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>Student Settings</h2>
+
+    <label>Select Grade</label>
+    <select id="grade">
+      <option>Grade 1</option>
+      <option>Grade 2</option>
+      <option>Grade 3</option>
+      <option>Grade 4</option>
+      <option>Grade 5</option>
+      <option>Grade 6</option>
+      <option>Grade 7</option>
+      <option>Grade 8</option>
+      <option>Grade 9</option>
+      <option>Grade 10</option>
+      <option>Grade 11</option>
+      <option>Grade 12</option>
+    </select>
+
+    <label>Select Language</label>
+    <select id="language">
+      <option>English</option>
+      <option>Amharic</option>
+    </select>
+  </div>
+
+  <div class="card">
+    <h2>Basic Calculator</h2>
+
+    <input
+      type="text"
+      id="display"
+      placeholder="Enter a number"
+      readonly
+    >
+
+    <div class="buttons">
+      <button onclick="clearDisplay()">C</button>
+      <button onclick="deleteLast()">DEL</button>
+      <button onclick="appendValue('%')">%</button>
+      <button onclick="appendValue('/')">÷</button>
+
+      <button onclick="appendValue('7')">7</button>
+      <button onclick="appendValue('8')">8</button>
+      <button onclick="appendValue('9')">9</button>
+      <button onclick="appendValue('*')">×</button>
+
+      <button onclick="appendValue('4')">4</button>
+      <button onclick="appendValue('5')">5</button>
+      <button onclick="appendValue('6')">6</button>
+      <button onclick="appendValue('-')">−</button>
+
+      <button onclick="appendValue('1')">1</button>
+      <button onclick="appendValue('2')">2</button>
+      <button onclick="appendValue('3')">3</button>
+      <button onclick="appendValue('+')">+</button>
+
+      <button onclick="appendValue('0')">0</button>
+      <button onclick="appendValue('.')">.</button>
+      <button onclick="calculate()">=</button>
+    </div>
+
+    <div class="result" id="result">
+      Result: 0
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Smart Mathematics Calculator | Version 1.0
+</footer>
+
+<script>
+const display = document.getElementById("display");
+const result = document.getElementById("result");
+
+function appendValue(value) {
+  display.value += value;
+}
+
+function clearDisplay() {
+  display.value = "";
+  result.textContent = "Result: 0";
+}
+
+function deleteLast() {
+  display.value = display.value.slice(0, -1);
+}
+
+function calculate() {
+  try {
+    const expression = display.value;
+
+    if (!expression ||
+        !/^[0-9+\-*/%.() ]+$/.test(expression)) {
+      throw new Error("Invalid input");
+    }
+
+    const answer = Function(
+      '"use strict"; return (' + expression + ')'
+    )();
+
+    if (!Number.isFinite(answer)) {
+      throw new Error("Invalid result");
+    }
+
+    result.textContent = "Result: " + answer;
+
+  } catch (error) {
+    result.textContent = "Invalid calculation";
+  }
+}
+</script>
+
+</body>
+</html>
