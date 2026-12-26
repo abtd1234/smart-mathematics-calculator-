@@ -293,12 +293,13 @@ language.addEventListener("change", function () {
   if (language.value === "Amharic") {
     document.getElementById("languageLabel").textContent = "ቋንቋ ይምረጡ";
     document.getElementById("basicTitle").textContent = "መሠረታዊ ካልኩሌተር";
-  } else {
     document.getElementById("scientificTitle").textContent = "ሳይንሳዊ ካልኩሌተር";
+  } else {
     document.getElementById("languageLabel").textContent = "Select Language";
     document.getElementById("basicTitle").textContent = "Basic Calculator";
- document.getElementById("scientificTitle").textContent = "Scientific Calculator"; }
-});
+    document.getElementById("scientificTitle").textContent = "Scientific Calculator";
+  }
+}); 
 </script>
 
 </body>
