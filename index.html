@@ -128,7 +128,7 @@ footer {
   </div>
 
 <div class="card">
-  <h2>Basic Calculator</h2>
+<h2 id="basicTitle">Basic Calculator</h2> 
 
   <input
     type="text"
@@ -169,8 +169,7 @@ footer {
 </div>
 
 <div class="card">
-  <h2>Scientific Calculator</h2>
-
+  <h2 id="scientificTitle">Scientific Calculator</h2>
   <div class="buttons">
     <button onclick="scientific('sqrt')">√</button>
     <button onclick="scientific('square')">x²</button>
@@ -293,10 +292,13 @@ function calculate() {
 language.addEventListener("change", function () {
   if (language.value === "Amharic") {
     document.getElementById("languageLabel").textContent = "ቋንቋ ይምረጡ";
+    document.getElementById("basicTitle").textContent = "መሠረታዊ ካልኩሌተር";
   } else {
+    document.getElementById("scientificTitle").textContent = "ሳይንሳዊ ካልኩሌተር";
     document.getElementById("languageLabel").textContent = "Select Language";
-  }
-}); 
+    document.getElementById("basicTitle").textContent = "Basic Calculator";
+ document.getElementById("scientificTitle").textContent = "Scientific Calculator"; }
+});
 </script>
 
 </body>
