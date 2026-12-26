@@ -119,11 +119,12 @@ footer {
       <option>Grade 12</option>
     </select>
 
-    <label>Select Language</label>
-    <select id="language">
-      <option>English</option>
-      <option>Amharic</option>
-    </select>
+ <label id="languageLabel">Select Language</label>
+
+<select id="language">
+  <option value="English">English</option>
+  <option value="Amharic">አማርኛ</option>
+</select>  
   </div>
 
 <div class="card">
@@ -287,6 +288,15 @@ function calculate() {
       break;
   }
 } 
+ const language = document.getElementById("language");
+
+language.addEventListener("change", function () {
+  if (language.value === "Amharic") {
+    document.getElementById("languageLabel").textContent = "ቋንቋ ይምረጡ";
+  } else {
+    document.getElementById("languageLabel").textContent = "Select Language";
+  }
+}); 
 </script>
 
 </body>
