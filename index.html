@@ -130,12 +130,7 @@ footer {
 <div class="card">
 <h2 id="basicTitle">Basic Calculator</h2> 
 
-  <input
-    type="text"
-    id="display"
-    placeholder="Enter a number"
-    readonly
-  >
+<input type="text" id="display" placeholder="Enter a number" readonly> 
 
   <div class="buttons">
     <button onclick="clearDisplay()">C</button>
@@ -163,9 +158,9 @@ footer {
     <button onclick="calculate()">=</button>
   </div>
 
-  <div class="result" id="result">
-    Result: 0
-  </div>
+<div class="result" id="result">
+  <span id="resultLabel">Result: 0</span>
+</div>
 </div>
 
 <div class="card">
@@ -290,11 +285,13 @@ function calculate() {
  const language = document.getElementById("language");
 
 language.addEventListener("change", function () {
+  document.getElementById("resultLabel").textContent = "ውጤት: 0";
   if (language.value === "Amharic") {
     document.getElementById("languageLabel").textContent = "ቋንቋ ይምረጡ";
     document.getElementById("basicTitle").textContent = "መሠረታዊ ካልኩሌተር";
     document.getElementById("scientificTitle").textContent = "ሳይንሳዊ ካልኩሌተር";
   } else {
+    document.getElementById("resultLabel").textContent = "Result: 0";
     document.getElementById("languageLabel").textContent = "Select Language";
     document.getElementById("basicTitle").textContent = "Basic Calculator";
     document.getElementById("scientificTitle").textContent = "Scientific Calculator";
