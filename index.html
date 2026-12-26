@@ -126,46 +126,48 @@ footer {
     </select>
   </div>
 
-  <div class="card">
-    <h2>Basic Calculator</h2>
+<div class="card">
+  <h2>Basic Calculator</h2>
 
-    <input
-      type="text"
-      id="display"
-      placeholder="Enter a number"
-      readonly
-    >
+  <input
+    type="text"
+    id="display"
+    placeholder="Enter a number"
+    readonly
+  >
 
-    <div class="buttons">
-      <button onclick="clearDisplay()">C</button>
-      <button onclick="deleteLast()">DEL</button>
-      <button onclick="appendValue('%')">%</button>
-      <button onclick="appendValue('/')">÷</button>
+  <div class="buttons">
+    <button onclick="clearDisplay()">C</button>
+    <button onclick="deleteLast()">DEL</button>
+    <button onclick="appendValue('%')">%</button>
+    <button onclick="appendValue('/')">÷</button>
 
-      <button onclick="appendValue('7')">7</button>
-      <button onclick="appendValue('8')">8</button>
-      <button onclick="appendValue('9')">9</button>
-      <button onclick="appendValue('*')">×</button>
+    <button onclick="appendValue('7')">7</button>
+    <button onclick="appendValue('8')">8</button>
+    <button onclick="appendValue('9')">9</button>
+    <button onclick="appendValue('*')">×</button>
 
-      <button onclick="appendValue('4')">4</button>
-      <button onclick="appendValue('5')">5</button>
-      <button onclick="appendValue('6')">6</button>
-      <button onclick="appendValue('-')">−</button>
+    <button onclick="appendValue('4')">4</button>
+    <button onclick="appendValue('5')">5</button>
+    <button onclick="appendValue('6')">6</button>
+    <button onclick="appendValue('-')">−</button>
 
-      <button onclick="appendValue('1')">1</button>
-      <button onclick="appendValue('2')">2</button>
-      <button onclick="appendValue('3')">3</button>
-      <button onclick="appendValue('+')">+</button>
+    <button onclick="appendValue('1')">1</button>
+    <button onclick="appendValue('2')">2</button>
+    <button onclick="appendValue('3')">3</button>
+    <button onclick="appendValue('+')">+</button>
 
-      <button onclick="appendValue('0')">0</button>
-      <button onclick="appendValue('.')">.</button>
-      <button onclick="calculate()">=</button>
-    </div>
+    <button onclick="appendValue('0')">0</button>
+    <button onclick="appendValue('.')">.</button>
+    <button onclick="calculate()">=</button>
+  </div>
 
-    <div class="result" id="result">
-      Result: 0
-      </div>
-     <div class="card">
+  <div class="result" id="result">
+    Result: 0
+  </div>
+</div>
+
+<div class="card">
   <h2>Scientific Calculator</h2>
 
   <div class="buttons">
@@ -183,10 +185,7 @@ footer {
     <button onclick="scientific('open')">(</button>
     <button onclick="scientific('close')">)</button>
     <button onclick="scientific('clear')">C</button>
-</div> 
-    </div>
   </div>
-
 </div>
 
 <footer>
@@ -233,6 +232,61 @@ function calculate() {
     result.textContent = "Invalid calculation";
   }
 }
+ function scientific(type) {
+
+  let value = Number(display.value);
+
+  switch(type) {
+
+    case "sqrt":
+      display.value = Math.sqrt(value);
+      break;
+
+    case "square":
+      display.value = Math.pow(value, 2);
+      break;
+
+    case "power":
+      display.value += "**";
+      break;
+
+    case "pi":
+      display.value += Math.PI;
+      break;
+
+    case "sin":
+      display.value = Math.sin(value * Math.PI / 180);
+      break;
+
+    case "cos":
+      display.value = Math.cos(value * Math.PI / 180);
+      break;
+
+    case "tan":
+      display.value = Math.tan(value * Math.PI / 180);
+      break;
+
+    case "log":
+      display.value = Math.log10(value);
+      break;
+
+    case "ln":
+      display.value = Math.log(value);
+      break;
+
+    case "open":
+      display.value += "(";
+      break;
+
+    case "close":
+      display.value += ")";
+      break;
+
+    case "clear":
+      clearDisplay();
+      break;
+  }
+} 
 </script>
 
 </body>
