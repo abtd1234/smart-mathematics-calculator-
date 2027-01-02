@@ -183,7 +183,249 @@ footer {
   </div>
 </div>
 
-<footer>
+<div class="card">
+
+  <h2 id="mathTricksTitle">Math Tricks</h2>
+
+  <h3 id="squareTitle">Square Tricks</h3>
+
+  <p id="squareDescription">
+    Calculate squares of numbers ending in 5.
+  </p>
+
+  <input
+    type="number"
+    id="squareInput"
+    placeholder="Enter number e.g. 35"
+  >
+
+  <button onclick="squareTrick()">
+    Calculate Square
+  </button>
+
+  <div class="result" id="squareResult">
+    Result will appear here.
+  </div>
+
+</div>
+ <div class="card">
+
+  <h2>Square Root Tricks</h2>
+
+  <p>Find the square root of a number.</p>
+
+  <input
+    type="number"
+    id="rootInput"
+    placeholder="Enter number e.g. 289"
+  >
+
+  <button onclick="squareRootTrick()">
+    Calculate Square Root
+  </button>
+
+  <div class="result" id="rootResult">
+    Result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Cube Tricks</h2>
+
+  <p>Calculate the cube of a number.</p>
+
+  <input
+    type="number"
+    id="cubeInput"
+    placeholder="Enter number e.g. 5"
+  >
+
+  <button onclick="cubeTrick()">
+    Calculate Cube
+  </button>
+
+  <div class="result" id="cubeResult">
+    Result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Cube Root Tricks</h2>
+
+  <p>Find the cube root of a number.</p>
+
+  <input
+    type="number"
+    id="cubeRootInput"
+    placeholder="Enter number e.g. 125"
+  >
+
+  <button onclick="cubeRootTrick()">
+    Calculate Cube Root
+  </button>
+
+  <div class="result" id="cubeRootResult">
+    Result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Multiplication Tricks</h2>
+
+  <p>Multiply two numbers using an easy method.</p>
+
+  <input
+    type="number"
+    id="multiplyA"
+    placeholder="Enter first number"
+  >
+
+  <input
+    type="number"
+    id="multiplyB"
+    placeholder="Enter second number"
+  >
+
+  <button onclick="multiplicationTrick()">
+    Multiply
+  </button>
+
+  <div class="result" id="multiplyResult">
+    Result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Division Tricks</h2>
+
+  <p>Divide two numbers easily.</p>
+
+  <input
+    type="number"
+    id="divideA"
+    placeholder="Enter dividend e.g. 144"
+  >
+
+  <input
+    type="number"
+    id="divideB"
+    placeholder="Enter divisor e.g. 12"
+  >
+
+  <button onclick="divisionTrick()">
+    Divide
+  </button>
+
+  <div class="result" id="divideResult">
+    Result will appear here.
+  </div>
+
+</div> 
+  <div class="card">
+
+  <h2>Percentage Tricks</h2>
+
+  <p>Calculate percentage easily.</p>
+
+  <input
+    type="number"
+    id="percentInput"
+    placeholder="Enter percentage e.g. 20"
+  >
+
+  <input
+    type="number"
+    id="percentNumber"
+    placeholder="Enter number e.g. 500"
+  >
+
+  <button onclick="percentageTrick()">
+    Calculate Percentage
+  </button>
+
+  <div class="result" id="percentResult">
+    Result will appear here.
+  </div>
+
+</div>
+<div class="card">
+
+  <h2>Fraction Tricks</h2>
+
+  <p>Calculate and simplify fractions.</p>
+
+  <input
+    type="number"
+    id="fractionA"
+    placeholder="First numerator"
+  >
+
+  <input
+    type="number"
+    id="fractionB"
+    placeholder="First denominator"
+  >
+
+  <select id="fractionOperation">
+    <option value="add">Addition (+)</option>
+    <option value="subtract">Subtraction (-)</option>
+    <option value="multiply">Multiplication (×)</option>
+    <option value="divide">Division (÷)</option>
+  </select>
+
+  <input
+    type="number"
+    id="fractionC"
+    placeholder="Second numerator"
+  >
+
+  <input
+    type="number"
+    id="fractionD"
+    placeholder="Second denominator"
+  >
+
+  <button onclick="fractionTrick()">
+    Calculate Fraction
+  </button>
+
+  <div class="result" id="fractionResult">
+    Result will appear here.
+  </div>
+
+</div>  
+ <div class="card">
+  <h2>Mental Mathematics</h2>
+
+  <p>
+    በቀላል ዘዴ ቁጥሮችን በአእምሮ አባዛ።
+  </p>
+
+  <label>Choose Trick:</label>
+
+  <select id="mentalTrick">
+    <option value="5">Multiply by 5</option>
+    <option value="9">Multiply by 9</option>
+    <option value="11">Multiply by 11</option>
+  </select>
+
+  <input
+    type="number"
+    id="mentalInput"
+    placeholder="Enter a number"
+  >
+
+  <button onclick="mentalMathTrick()">
+    Calculate
+  </button>
+
+  <p id="mentalResult"></p>
+</div> 
+  <footer>
   Smart Mathematics Calculator | Version 1.0
 </footer>
 
@@ -282,6 +524,336 @@ function calculate() {
       break;
   }
 } 
+ function squareTrick() {
+
+  const number = Number(
+    document.getElementById("squareInput").value
+  );
+
+  const output = document.getElementById("squareResult");
+
+  if (
+    !Number.isInteger(number) ||
+    number < 5 ||
+    number % 10 !== 5
+  ) {
+    output.textContent =
+      "Enter a positive integer ending in 5.";
+    return;
+  }
+
+  const first = Math.floor(number / 10);
+
+  const step1 = first * (first + 1);
+
+  const answer = step1 * 100 + 25;
+
+  output.innerHTML =
+    number + "² = " + answer +
+    "<br>Step 1: " + first + " × " +
+    (first + 1) + " = " + step1 +
+    "<br>Step 2: Add 25 at the end.";
+} 
+function squareRootTrick() {
+
+  const number = Number(
+    document.getElementById("rootInput").value
+  );
+
+  const output = document.getElementById("rootResult");
+
+  if (
+    document.getElementById("rootInput").value === "" ||
+    !Number.isFinite(number) ||
+    number < 0
+  ) {
+    output.textContent = "Enter a valid positive number.";
+    return;
+  }
+
+  const answer = Math.sqrt(number);
+
+  if (Number.isInteger(answer)) {
+
+    output.innerHTML =
+      "√" + number + " = " + answer +
+      "<br>Check: " + answer + " × " +
+      answer + " = " + number;
+
+  } else {
+
+    output.innerHTML =
+      "√" + number + " ≈ " + answer.toFixed(4) +
+      "<br>This is not a perfect square.";
+
+  }
+}  
+function cubeTrick() {
+
+  const input = document.getElementById("cubeInput");
+
+  const number = Number(input.value);
+
+  const output = document.getElementById("cubeResult");
+
+  if (input.value.trim() === "" || !Number.isFinite(number)) {
+
+    output.textContent = "Enter a valid number.";
+
+    return;
+  }
+
+  const answer = number * number * number;
+
+  output.innerHTML =
+    number + "³ = " + answer +
+    "<br>Step 1: " + number + " × " + number +
+    " = " + (number * number) +
+    "<br>Step 2: " + (number * number) +
+    " × " + number + " = " + answer;
+}  
+function cubeRootTrick() {
+
+  const input = document.getElementById("cubeRootInput");
+
+  const number = Number(input.value);
+
+  const output = document.getElementById("cubeRootResult");
+
+  if (input.value.trim() === "" || !Number.isFinite(number)) {
+    output.textContent = "Enter a valid number.";
+    return;
+  }
+
+  const answer = Math.cbrt(number);
+
+  const rounded = Number(answer.toFixed(6));
+
+  output.innerHTML =
+    "∛" + number + " = " + rounded +
+    "<br>Check: " + rounded + " × " +
+    rounded + " × " + rounded;
+}  
+function multiplicationTrick() {
+
+  const aInput = document.getElementById("multiplyA");
+  const bInput = document.getElementById("multiplyB");
+
+  const a = Number(aInput.value);
+  const b = Number(bInput.value);
+
+  const output = document.getElementById("multiplyResult");
+
+  if (
+    aInput.value.trim() === "" ||
+    bInput.value.trim() === "" ||
+    !Number.isFinite(a) ||
+    !Number.isFinite(b)
+  ) {
+    output.textContent = "Enter two valid numbers.";
+    return;
+  }
+
+  const answer = a * b;
+
+  output.innerHTML =
+    a + " × " + b + " = " + answer +
+    "<br>Step 1: Multiply " + a + " by " + b +
+    "<br>Step 2: Answer = " + answer;
+}  
+ function divisionTrick() {
+
+  const aInput = document.getElementById("divideA");
+  const bInput = document.getElementById("divideB");
+
+  const a = Number(aInput.value);
+  const b = Number(bInput.value);
+
+  const output = document.getElementById("divideResult");
+
+  if (
+    aInput.value.trim() === "" ||
+    bInput.value.trim() === "" ||
+    !Number.isFinite(a) ||
+    !Number.isFinite(b)
+  ) {
+    output.textContent = "Enter two valid numbers.";
+    return;
+  }
+
+  if (b === 0) {
+    output.textContent = "Cannot divide by zero.";
+    return;
+  }
+
+  const answer = a / b;
+
+  output.innerHTML =
+    a + " ÷ " + b + " = " + answer +
+    "<br>Check: " + answer + " × " + b +
+    " = " + a;
+} 
+  function percentageTrick() {
+
+  const pInput = document.getElementById("percentInput");
+  const nInput = document.getElementById("percentNumber");
+
+  const p = Number(pInput.value);
+  const n = Number(nInput.value);
+
+  const output = document.getElementById("percentResult");
+
+  if (
+    pInput.value.trim() === "" ||
+    nInput.value.trim() === "" ||
+    !Number.isFinite(p) ||
+    !Number.isFinite(n)
+  ) {
+    output.textContent = "Enter valid numbers.";
+    return;
+  }
+
+  const answer = (p / 100) * n;
+
+  output.innerHTML =
+    p + "% of " + n + " = " + answer +
+    "<br>Step 1: " + p + " ÷ 100 = " + (p / 100) +
+    "<br>Step 2: " + (p / 100) + " × " + n +
+    " = " + answer;
+}
+function fractionTrick() {
+
+  const a = Number(document.getElementById("fractionA").value);
+  const b = Number(document.getElementById("fractionB").value);
+  const c = Number(document.getElementById("fractionC").value);
+  const d = Number(document.getElementById("fractionD").value);
+
+  const operation = document.getElementById("fractionOperation").value;
+
+  const output = document.getElementById("fractionResult");
+
+  if (
+    document.getElementById("fractionA").value.trim() === "" ||
+    document.getElementById("fractionB").value.trim() === "" ||
+    document.getElementById("fractionC").value.trim() === "" ||
+    document.getElementById("fractionD").value.trim() === "" ||
+    ![a,b,c,d].every(Number.isFinite)
+  ) {
+    output.textContent = "Enter all fraction values.";
+    return;
+  }
+
+  if (b === 0 || d === 0) {
+    output.textContent = "Denominator cannot be zero.";
+    return;
+  }
+
+  let numerator;
+  let denominator;
+
+  if (operation === "add") {
+    numerator = a * d + c * b;
+    denominator = b * d;
+  }
+
+  else if (operation === "subtract") {
+    numerator = a * d - c * b;
+    denominator = b * d;
+  }
+
+  else if (operation === "multiply") {
+    numerator = a * c;
+    denominator = b * d;
+  }
+
+  else {
+    if (c === 0) {
+      output.textContent = "Cannot divide by zero fraction.";
+      return;
+    }
+
+    numerator = a * d;
+    denominator = b * c;
+  }
+
+  const gcd = (x, y) => {
+    x = Math.abs(x);
+    y = Math.abs(y);
+
+    while (y) {
+      [x, y] = [y, x % y];
+    }
+
+    return x;
+  };
+
+  if (denominator < 0) {
+    numerator = -numerator;
+    denominator = -denominator;
+  }
+
+  const divisor = gcd(numerator, denominator);
+
+  const simpleNumerator = numerator / divisor;
+  const simpleDenominator = denominator / divisor;
+
+  output.innerHTML =
+    "Answer: " + simpleNumerator +
+    " / " + simpleDenominator +
+    "<br>Decimal: " +
+    (simpleNumerator / simpleDenominator);
+}  
+function mentalMathTrick() {
+
+  const number = Number(
+    document.getElementById("mentalInput").value
+  );
+
+  const trick = document.getElementById("mentalTrick").value;
+
+  const result = document.getElementById("mentalResult");
+
+  if (
+    document.getElementById("mentalInput").value.trim() === ""
+  ) {
+    result.textContent = "Please enter a number.";
+    return;
+  }
+
+  let answer;
+  let explanation;
+
+  if (trick === "5") {
+
+    answer = number * 10 / 2;
+
+    explanation =
+      number + " × 10 = " + (number * 10) +
+      ", then ÷ 2 = " + answer;
+
+  } else if (trick === "9") {
+
+    answer = number * 10 - number;
+
+    explanation =
+      number + " × 10 = " + (number * 10) +
+      ", then subtract " + number +
+      " = " + answer;
+
+  } else if (trick === "11") {
+
+    answer = number * 10 + number;
+
+    explanation =
+      number + " × 10 = " + (number * 10) +
+      ", then add " + number +
+      " = " + answer;
+  }
+
+  result.textContent =
+    "Answer: " + answer +
+    " | Method: " + explanation;
+}  
  const language = document.getElementById("language");
 
 language.addEventListener("change", function () {
