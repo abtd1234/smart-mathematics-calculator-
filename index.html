@@ -425,7 +425,764 @@ footer {
 
   <p id="mentalResult"></p>
 </div> 
-  <footer>
+ <div class="card">
+
+  <h2>Estimation Tricks</h2>
+
+  <p>
+    ቁጥሮችን ወደ ቀላል ቁጥር በማጠጋጋት
+    ግምታዊ ውጤት አግኝ።
+  </p>
+
+  <input
+    type="number"
+    id="estimateA"
+    placeholder="First number"
+  >
+
+  <input
+    type="number"
+    id="estimateB"
+    placeholder="Second number"
+  >
+
+  <select id="estimateOperation">
+    <option value="add">Addition (+)</option>
+    <option value="subtract">Subtraction (-)</option>
+    <option value="multiply">Multiplication (×)</option>
+    <option value="divide">Division (÷)</option>
+  </select>
+
+  <button onclick="estimateTrick()">
+    Estimate Answer
+  </button>
+
+  <div class="result" id="estimateResult">
+    Estimated result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Number Pattern Tricks</h2>
+
+  <p>
+    Enter at least three numbers separated by commas.
+  </p>
+
+  <input
+    type="text"
+    id="patternInput"
+    placeholder="Example: 2, 4, 6, 8"
+  >
+
+  <button onclick="numberPatternTrick()">
+    Find Next Number
+  </button>
+
+  <div class="result" id="patternResult">
+    Next number will appear here.
+  </div>
+
+</div> 
+<div class="card">
+
+  <h2>Prime Number Checker</h2>
+
+  <p>
+    Check whether a number is prime or not.
+  </p>
+
+  <input
+    type="number"
+    id="primeInput"
+    placeholder="Enter a whole number"
+  >
+
+  <button onclick="checkPrimeNumber()">
+    Check Number
+  </button>
+
+  <div class="result" id="primeResult">
+    Result will appear here.
+  </div>
+
+</div>
+<div class="card">
+
+  <h2>Even and Odd Number Checker</h2>
+
+  <p>
+    Check whether a number is even or odd.
+  </p>
+
+  <input
+    type="number"
+    id="evenOddInput"
+    placeholder="Enter a whole number"
+  >
+
+  <button onclick="checkEvenOdd()">
+    Check Number
+  </button>
+
+  <div class="result" id="evenOddResult">
+    Result will appear here.
+  </div>  
+<div class="card">
+
+  <h2>GCD and LCM Calculator</h2>
+
+  <p>Find the GCD and LCM of two whole numbers.</p>
+
+  <input
+    type="number"
+    id="gcdA"
+    placeholder="First number"
+  >
+
+  <input
+    type="number"
+    id="gcdB"
+    placeholder="Second number"
+  >
+
+  <button onclick="calculateGCDLCM()">
+    Calculate GCD and LCM
+  </button>
+
+  <div class="result" id="gcdLcmResult">
+    Result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Factorial Calculator</h2>
+
+  <p>Calculate the factorial of a whole number.</p>
+
+  <input
+    type="number"
+    id="factorialInput"
+    placeholder="Enter a number (0–170)"
+    min="0"
+    max="170"
+  >
+
+  <button onclick="calculateFactorial()">
+    Calculate Factorial
+  </button>
+
+  <div class="result" id="factorialResult">
+    Result will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Number Base Converter</h2>
+
+  <p>Convert numbers between different number systems.</p>
+
+  <input
+    type="text"
+    id="baseInput"
+    placeholder="Enter a number"
+  >
+
+  <label>Select Input Base:</label>
+
+  <select id="inputBase">
+    <option value="2">Binary (Base 2)</option>
+    <option value="8">Octal (Base 8)</option>
+    <option value="10" selected>Decimal (Base 10)</option>
+    <option value="16">Hexadecimal (Base 16)</option>
+  </select>
+
+  <button onclick="convertNumberBase()">
+    Convert Number
+  </button>
+
+  <div class="result" id="baseResult">
+    Converted results will appear here.
+  </div>
+
+</div> 
+ <div class="card">
+
+  <h2>Random Number Generator</h2>
+
+  <p>Generate a random whole number.</p>
+
+  <input
+    type="number"
+    id="randomMin"
+    placeholder="Minimum number"
+  >
+
+  <input
+    type="number"
+    id="randomMax"
+    placeholder="Maximum number"
+  >
+
+  <button onclick="generateRandomNumber()">
+    Generate Number
+  </button>
+
+  <div class="result" id="randomResult">
+    Random number will appear here.
+  </div>
+
+</div> 
+  <div class="card">
+
+  <h2>Average Calculator</h2>
+
+  <p>
+    Enter numbers separated by commas to calculate their average.
+  </p>
+
+  <input
+    type="text"
+    id="averageInput"
+    placeholder="Example: 10, 20, 30, 40, 50"
+  >
+
+  <button onclick="calculateAverage()">
+    Calculate Average
+  </button>
+
+  <div class="result" id="averageResult">
+    Average will appear here.
+  </div>
+
+</div>    
+<div class="card">
+
+  <h2>Median and Mode Calculator</h2>
+
+  <p>Enter numbers separated by commas.</p>
+
+  <input
+    type="text"
+    id="medianModeInput"
+    placeholder="Example: 2, 3, 3, 5, 7"
+  >
+
+  <button onclick="calculateMedianMode()">
+    Calculate Median and Mode
+  </button>
+
+  <div class="result" id="medianModeResult">
+    Results will appear here.
+  </div>
+
+</div>  
+<!-- Range Calculator -->
+<div class="card">
+
+  <h2>Range Calculator</h2>
+
+  <p>Enter numbers separated by commas:</p>
+
+  <input
+    type="text"
+    id="rangeInput"
+    placeholder="Example: 5, 10, 15, 20"
+  >
+
+  <button onclick="calculateRange()">
+    Calculate Range
+  </button>
+
+  <h3 id="rangeResult">Result will appear here</h3>
+
+</div> 
+<!-- Standard Deviation Calculator -->
+<div class="card">
+
+  <h2>Standard Deviation Calculator</h2>
+
+  <p>Enter numbers separated by commas:</p>
+
+  <input
+    type="text"
+    id="stdDevInput"
+    placeholder="Example: 2, 4, 6, 8, 10"
+  >
+
+  <button onclick="calculateStandardDeviation()">
+    Calculate Standard Deviation
+  </button>
+
+  <h3 id="stdDevResult">
+    Result will appear here
+  </h3>
+
+</div> 
+<!-- Percentage Increase and Decrease -->
+<div class="card">
+
+  <h2>Percentage Increase / Decrease</h2>
+
+  <label>Original Number:</label>
+  <input
+    type="number"
+    id="percentOriginal"
+    placeholder="Enter original number"
+  >
+
+  <label>New Number:</label>
+  <input
+    type="number"
+    id="percentNew"
+    placeholder="Enter new number"
+  >
+
+  <button onclick="calculatePercentChange()">
+    Calculate Change
+  </button>
+
+  <h3 id="percentChangeResult">
+    Result will appear here
+  </h3>
+
+</div> 
+ <!-- Ratio Simplifier -->
+<div class="card">
+
+  <h2>Ratio Simplifier</h2>
+
+  <input
+    type="number"
+    id="ratioA"
+    placeholder="First number"
+  >
+
+  <input
+    type="number"
+    id="ratioB"
+    placeholder="Second number"
+  >
+
+  <button onclick="simplifyRatio()">
+    Simplify Ratio
+  </button>
+
+  <h3 id="ratioResult">
+    Result will appear here
+  </h3>
+
+</div> 
+ <!-- Geometry Calculator -->
+<div class="card">
+
+  <h2>Geometry Calculator</h2>
+
+  <label>Select Shape:</label>
+
+  <select id="geometryShape">
+    <option value="square">Square</option>
+    <option value="rectangle">Rectangle</option>
+    <option value="circle">Circle</option>
+  </select>
+
+  <input
+    type="number"
+    id="geometryLength"
+    placeholder="Length / Side / Radius"
+    min="0"
+  >
+
+  <input
+    type="number"
+    id="geometryWidth"
+    placeholder="Width (Rectangle only)"
+    min="0"
+  >
+
+  <button onclick="calculateGeometry()">
+    Calculate Area and Perimeter
+  </button>
+
+  <h3 id="geometryResult">
+    Result will appear here
+  </h3>
+
+</div> 
+<!-- Quadratic Equation Solver -->
+<div class="card">
+
+  <h2>Quadratic Equation Solver</h2>
+
+  <p>Equation: ax² + bx + c = 0</p>
+
+  <input
+    type="number"
+    id="quadA"
+    placeholder="Enter a"
+  >
+
+  <input
+    type="number"
+    id="quadB"
+    placeholder="Enter b"
+  >
+
+  <input
+    type="number"
+    id="quadC"
+    placeholder="Enter c"
+  >
+
+  <button onclick="solveQuadratic()">
+    Solve Equation
+  </button>
+
+  <h3 id="quadraticResult">
+    Result will appear here
+  </h3>
+
+</div> 
+ <!-- Linear Equation Solver -->
+<div class="card">
+
+  <h2>Linear Equation Solver</h2>
+
+  <p>Equation: ax + b = c</p>
+
+  <input
+    type="number"
+    id="linearA"
+    placeholder="Enter a"
+  >
+
+  <input
+    type="number"
+    id="linearB"
+    placeholder="Enter b"
+  >
+
+  <input
+    type="number"
+    id="linearC"
+    placeholder="Enter c"
+  >
+
+  <button onclick="solveLinearEquation()">
+    Solve Equation
+  </button>
+
+  <h3 id="linearResult">
+    Result will appear here
+  </h3>
+
+</div> 
+ <!-- Linear Equation Solver -->
+<div class="card">
+
+  <h2>Linear Equation Solver</h2>
+
+  <p>Equation: ax + b = c</p>
+
+  <input
+    type="number"
+    id="linearA"
+    placeholder="Enter a"
+  >
+
+  <input
+    type="number"
+    id="linearB"
+    placeholder="Enter b"
+  >
+
+  <input
+    type="number"
+    id="linearC"
+    placeholder="Enter c"
+  >
+
+  <button onclick="solveLinearEquation()">
+    Solve Equation
+  </button>
+
+  <h3 id="linearResult">
+    Result will appear here
+  </h3>
+
+</div> 
+<!-- Scientific Statistics Calculator -->
+<div class="card">
+
+  <h2>Scientific Statistics Calculator</h2>
+
+  <p>Enter numbers separated by commas:</p>
+
+  <input
+    type="text"
+    id="statisticsInput"
+    placeholder="Example: 10, 20, 30, 40, 50"
+  >
+
+  <button onclick="calculateStatistics()">
+    Calculate Statistics
+  </button>
+
+  <h3 id="statisticsResult">
+    Result will appear here
+  </h3>
+
+</div>  
+ <!-- Interest Calculator -->
+<div class="card">
+
+  <h2>Interest Calculator</h2>
+
+  <label>Principal Amount:</label>
+  <input
+    type="number"
+    id="interestPrincipal"
+    placeholder="Enter amount"
+    min="0"
+  >
+
+  <label>Annual Interest Rate (%):</label>
+  <input
+    type="number"
+    id="interestRate"
+    placeholder="Enter rate"
+    min="0"
+  >
+
+  <label>Time (Years):</label>
+  <input
+    type="number"
+    id="interestTime"
+    placeholder="Enter years"
+    min="0"
+  >
+
+  <label>Compound Frequency:</label>
+  <select id="compoundFrequency">
+    <option value="1">Yearly</option>
+    <option value="2">Half-Yearly</option>
+    <option value="4">Quarterly</option>
+    <option value="12">Monthly</option>
+  </select>
+
+  <button onclick="calculateInterest()">
+    Calculate Interest
+  </button>
+
+  <h3 id="interestResult">
+    Result will appear here
+  </h3>
+
+</div>
+<!-- Discount Calculator -->
+<div class="card">
+
+  <h2>Discount Calculator</h2>
+
+  <label>Original Price:</label>
+  <input
+    type="number"
+    id="discountPrice"
+    placeholder="Enter original price"
+    min="0"
+  >
+
+  <label>Discount Percentage (%):</label>
+  <input
+    type="number"
+    id="discountPercent"
+    placeholder="Enter discount percentage"
+    min="0"
+    max="100"
+  >
+
+  <button onclick="calculateDiscount()">
+    Calculate Discount
+  </button>
+
+  <h3 id="discountResult">
+    Result will appear here
+  </h3>
+
+</div>  
+ <!-- Profit and Loss Calculator -->
+<div class="card">
+
+  <h2>Profit and Loss Calculator</h2>
+
+  <label>Cost Price:</label>
+  <input
+    type="number"
+    id="costPrice"
+    placeholder="Enter cost price"
+    min="0"
+  >
+
+  <label>Selling Price:</label>
+  <input
+    type="number"
+    id="sellingPrice"
+    placeholder="Enter selling price"
+    min="0"
+  >
+
+  <button onclick="calculateProfitLoss()">
+    Calculate Profit / Loss
+  </button>
+
+  <h3 id="profitLossResult">
+    Result will appear here
+  </h3>
+
+</div> 
+<!-- Age Calculator -->
+<div class="card">
+
+  <h2>Age Calculator</h2>
+
+  <label>Date of Birth:</label>
+
+  <input
+    type="date"
+    id="birthDateInput"
+  >
+
+  <button onclick="calculateAge()">
+    Calculate Age
+  </button>
+
+  <h3 id="ageResult">
+    Result will appear here
+  </h3>
+
+</div>  
+<!-- Time Calculator -->
+<div class="card">
+
+  <h2>Time Calculator</h2>
+
+  <label>First Time:</label>
+
+  <input type="number" id="timeHour1" placeholder="Hours" min="0">
+  <input type="number" id="timeMinute1" placeholder="Minutes" min="0" max="59">
+  <input type="number" id="timeSecond1" placeholder="Seconds" min="0" max="59">
+
+  <label>Second Time:</label>
+
+  <input type="number" id="timeHour2" placeholder="Hours" min="0">
+  <input type="number" id="timeMinute2" placeholder="Minutes" min="0" max="59">
+  <input type="number" id="timeSecond2" placeholder="Seconds" min="0" max="59">
+
+  <label>Operation:</label>
+
+  <select id="timeOperation">
+    <option value="add">Addition (+)</option>
+    <option value="subtract">Subtraction (-)</option>
+  </select>
+
+  <button onclick="calculateTime()">
+    Calculate Time
+  </button>
+
+  <h3 id="timeResult">
+    Result will appear here
+  </h3>
+
+</div>  
+ function calculateTime() {
+
+  const result = document.getElementById("timeResult");
+
+  const ids = [
+    "timeHour1",
+    "timeMinute1",
+    "timeSecond1",
+    "timeHour2",
+    "timeMinute2",
+    "timeSecond2"
+  ];
+
+  const values = ids.map(id =>
+    document.getElementById(id).value
+  );
+
+  if (values.some(value => value.trim() === "")) {
+    result.textContent = "Please enter all time values.";
+    return;
+  }
+
+  const [h1, m1, s1, h2, m2, s2] =
+    values.map(Number);
+
+  if (
+    !values.every(value => Number.isFinite(Number(value))) ||
+    [h1, m1, s1, h2, m2, s2].some(value => value < 0) ||
+    m1 > 59 || m2 > 59 ||
+    s1 > 59 || s2 > 59
+  ) {
+    result.textContent = "Please enter valid time values.";
+    return;
+  }
+
+  const firstTotal = h1 * 3600 + m1 * 60 + s1;
+  const secondTotal = h2 * 3600 + m2 * 60 + s2;
+
+  const operation =
+    document.getElementById("timeOperation").value;
+
+  let total;
+
+  if (operation === "add") {
+    total = firstTotal + secondTotal;
+  } else {
+    total = firstTotal - secondTotal;
+  }
+
+  const sign = total < 0 ? "-" : "";
+
+  total = Math.abs(total);
+
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = total % 60;
+
+  result.textContent =
+    "Result: " + sign +
+    hours + " Hours, " +
+    minutes + " Minutes, " +
+    seconds + " Seconds";
+} 
+    
+<!-- Scientific Notation Calculator -->
+<div class="card">
+
+  <h2>Scientific Notation Calculator</h2>
+
+  <input
+    type="number"
+    id="scientificNumber"
+    placeholder="Enter a number"
+    step="any"
+  >
+
+  <button onclick="convertScientificNotation()">
+    Convert
+  </button>
+
+  <h3 id="scientificNotationResult">
+    Result will appear here
+  </h3>
+
+</div>
+    <footer>
   Smart Mathematics Calculator | Version 1.0
 </footer>
 
@@ -869,6 +1626,1314 @@ language.addEventListener("change", function () {
     document.getElementById("scientificTitle").textContent = "Scientific Calculator";
   }
 }); 
+function estimateTrick() {
+
+  const aInput = document.getElementById("estimateA");
+  const bInput = document.getElementById("estimateB");
+
+  const a = Number(aInput.value);
+  const b = Number(bInput.value);
+
+  const operation =
+    document.getElementById("estimateOperation").value;
+
+  const output =
+    document.getElementById("estimateResult");
+
+  if (
+    aInput.value.trim() === "" ||
+    bInput.value.trim() === "" ||
+    !Number.isFinite(a) ||
+    !Number.isFinite(b)
+  ) {
+    output.textContent = "Enter two valid numbers.";
+    return;
+  }
+
+  if (operation === "divide" && b === 0) {
+    output.textContent = "Cannot divide by zero.";
+    return;
+  }
+
+  const roundA = Math.round(a / 10) * 10;
+  const roundB = Math.round(b / 10) * 10;
+
+  let answer;
+
+  if (operation === "add") {
+    answer = roundA + roundB;
+  }
+
+  else if (operation === "subtract") {
+    answer = roundA - roundB;
+  }
+
+  else if (operation === "multiply") {
+    answer = roundA * roundB;
+  }
+
+  else {
+    answer = roundB === 0
+      ? "Cannot estimate division by zero."
+      : roundA / roundB;
+  }
+
+  output.textContent =
+    "Rounded numbers: " + roundA + " and " + roundB +
+    " | Estimated Answer: " + answer;
+}  
+function numberPatternTrick() {
+
+  const input = document.getElementById("patternInput");
+  const output = document.getElementById("patternResult");
+
+  const numbers = input.value
+    .split(",")
+    .map(x => x.trim())
+    .map(Number);
+
+  if (
+    numbers.length < 3 ||
+    numbers.some(x => x === "" || !Number.isFinite(x))
+  ) {
+    output.textContent =
+      "Enter at least three valid numbers separated by commas.";
+    return;
+  }
+
+  const difference =
+    numbers[1] - numbers[0];
+
+  const sameDifference = numbers.every(
+    (number, index) =>
+      index === 0 ||
+      number - numbers[index - 1] === difference
+  );
+
+  if (sameDifference) {
+
+    const next = numbers[numbers.length - 1] + difference;
+
+    output.textContent =
+      "Pattern: Add " + difference +
+      " | Next number: " + next;
+
+  } else {
+
+    output.textContent =
+      "This pattern is not a simple equal-difference sequence.";
+
+  }
+}  
+function checkPrimeNumber() {
+
+  const input = document.getElementById("primeInput");
+  const output = document.getElementById("primeResult");
+
+  const number = Number(input.value);
+
+  if (
+    input.value.trim() === "" ||
+    !Number.isSafeInteger(number) ||
+    number < 0
+  ) {
+    output.textContent = "Enter a valid positive whole number.";
+    return;
+  }
+
+  if (number < 2) {
+    output.textContent =
+      number + " is not a Prime Number.";
+    return;
+  }
+
+  let isPrime = true;
+
+  for (let i = 2; i <= Math.sqrt(number); i++) {
+
+    if (number % i === 0) {
+      isPrime = false;
+      break;
+    }
+
+  }
+
+  if (isPrime) {
+
+    output.innerHTML =
+      number + " is a <strong>Prime Number</strong>." +
+      "<br>It is divisible only by 1 and itself.";
+
+  } else {
+
+    output.innerHTML =
+      number + " is <strong>Not a Prime Number</strong>.";
+
+  }
+}  
+ function checkEvenOdd() {
+
+  const input =
+    document.getElementById("evenOddInput");
+
+  const output =
+    document.getElementById("evenOddResult");
+
+  const number = Number(input.value);
+
+  if (
+    input.value.trim() === "" ||
+    !Number.isSafeInteger(number)
+  ) {
+
+    output.textContent =
+      "Enter a valid whole number.";
+
+    return;
+  }
+
+  if (number % 2 === 0) {
+
+    output.innerHTML =
+      number + " is an <strong>Even Number</strong>." +
+      "<br>Because it is divisible by 2.";
+
+  } else {
+
+    output.innerHTML =
+      number + " is an <strong>Odd Number</strong>." +
+      "<br>Because it is not divisible by 2.";
+
+  }
+}
+function calculateGCDLCM() {
+
+  const inputA = document.getElementById("gcdA");
+  const inputB = document.getElementById("gcdB");
+
+  const a = Number(inputA.value);
+  const b = Number(inputB.value);
+
+  const output =
+    document.getElementById("gcdLcmResult");
+
+  if (
+    inputA.value.trim() === "" ||
+    inputB.value.trim() === "" ||
+    !Number.isSafeInteger(a) ||
+    !Number.isSafeInteger(b)
+  ) {
+    output.textContent = "Enter two valid whole numbers.";
+    return;
+  }
+
+  if (a === 0 && b === 0) {
+    output.textContent = "GCD and LCM are undefined for 0 and 0.";
+    return;
+  }
+
+  let x = Math.abs(a);
+  let y = Math.abs(b);
+
+  while (y !== 0) {
+    let remainder = x % y;
+    x = y;
+    y = remainder;
+  }
+
+  const gcd = x;
+
+  const lcm = gcd === 0
+    ? 0
+    : Math.abs((a / gcd) * b);
+
+  output.innerHTML =
+    "GCD = " + gcd +
+    "<br>LCM = " + lcm +
+    "<br>Explanation: The GCD is the greatest common divisor.";
+} 
+ function calculateFactorial() {
+
+  const input =
+    document.getElementById("factorialInput");
+
+  const output =
+    document.getElementById("factorialResult");
+
+  const number = Number(input.value);
+
+  if (
+    input.value.trim() === "" ||
+    !Number.isInteger(number) ||
+    number < 0 ||
+    number > 170
+  ) {
+    output.textContent =
+      "Enter a whole number between 0 and 170.";
+    return;
+  }
+
+  let answer = 1;
+  let steps = [];
+
+  for (let i = number; i >= 1; i--) {
+
+    answer *= i;
+    steps.push(i);
+
+  }
+
+  output.innerHTML =
+    number + "! = " + answer +
+    "<br>Calculation: " +
+    (number === 0 ? "0! = 1" : steps.join(" × ") + " = " + answer);
+} 
+function convertNumberBase() {
+
+  const input =
+    document.getElementById("baseInput");
+
+  const base =
+    Number(document.getElementById("inputBase").value);
+
+  const output =
+    document.getElementById("baseResult");
+
+  const value = input.value.trim();
+
+  if (value === "") {
+    output.textContent = "Please enter a number.";
+    return;
+  }
+
+  const decimal = parseInt(value, base);
+
+  if (
+    !Number.isSafeInteger(decimal) ||
+    decimal < 0 ||
+    decimal.toString(base) !== value.toLowerCase()
+  ) {
+    output.textContent =
+      "Invalid number for the selected base.";
+    return;
+  }
+
+  output.innerHTML =
+    "Binary (Base 2): " + decimal.toString(2) +
+    "<br>Octal (Base 8): " + decimal.toString(8) +
+    "<br>Decimal (Base 10): " + decimal.toString(10) +
+    "<br>Hexadecimal (Base 16): " + decimal.toString(16).toUpperCase();
+
+} 
+function generateRandomNumber() {
+
+  const minInput = document.getElementById("randomMin");
+  const maxInput = document.getElementById("randomMax");
+
+  const output = document.getElementById("randomResult");
+
+  const min = Number(minInput.value);
+  const max = Number(maxInput.value);
+
+  if (
+    minInput.value.trim() === "" ||
+    maxInput.value.trim() === "" ||
+    !Number.isSafeInteger(min) ||
+    !Number.isSafeInteger(max)
+  ) {
+    output.textContent = "Enter two valid whole numbers.";
+    return;
+  }
+
+  if (min > max) {
+    output.textContent = "Minimum must not exceed maximum.";
+    return;
+  }
+
+  const random = Math.floor(
+    Math.random() * (max - min + 1)
+  ) + min;
+
+  output.innerHTML =
+    "Random Number: <strong>" + random + "</strong>" +
+    "<br>Range: " + min + " to " + max;
+}  
+ function calculateAverage() {
+
+  const input = document.getElementById("averageInput");
+  const output = document.getElementById("averageResult");
+
+  const value = input.value.trim();
+
+  if (value === "") {
+    output.textContent = "Please enter numbers.";
+    return;
+  }
+
+  const numbers = value.split(",").map(x => x.trim());
+
+  if (
+    numbers.some(x => x === "" || !Number.isFinite(Number(x)))
+  ) {
+    output.textContent =
+      "Enter valid numbers separated by commas.";
+    return;
+  }
+
+  const sum = numbers.reduce(
+    (total, number) => total + Number(number), 0
+  );
+
+  const average = sum / numbers.length;
+
+  output.innerHTML =
+    "Numbers: " + numbers.join(", ") +
+    "<br>Sum: " + sum +
+    "<br>Count: " + numbers.length +
+    "<br><strong>Average: " + average + "</strong>" +
+    "<br>Formula: Sum ÷ Count";
+} 
+function calculateMedianMode() {
+
+  const input =
+    document.getElementById("medianModeInput");
+
+  const output =
+    document.getElementById("medianModeResult");
+
+  const value = input.value.trim();
+
+  if (value === "") {
+    output.textContent = "Please enter numbers.";
+    return;
+  }
+
+  const numbers = value.split(",").map(x => x.trim());
+
+  if (
+    numbers.some(x => x === "" || !Number.isFinite(Number(x)))
+  ) {
+    output.textContent = "Enter valid numbers separated by commas.";
+    return;
+  }
+
+  const sorted = numbers.map(Number).sort((a, b) => a - b);
+
+  const middle = Math.floor(sorted.length / 2);
+
+  let median;
+
+  if (sorted.length % 2 === 0) {
+    median = (sorted[middle - 1] + sorted[middle]) / 2;
+  } else {
+    median = sorted[middle];
+  }
+
+  const frequency = {};
+
+  sorted.forEach(number => {
+    frequency[number] = (frequency[number] || 0) + 1;
+  });
+
+  const highestFrequency = Math.max(
+    ...Object.values(frequency)
+  );
+
+  const modes = Object.keys(frequency)
+    .filter(number => frequency[number] === highestFrequency);
+
+  const modeResult = highestFrequency === 1
+    ? "No Mode"
+    : modes.join(", ");
+
+  output.innerHTML =
+    "Sorted Numbers: " + sorted.join(", ") +
+    "<br>Median: " + median +
+    "<br>Mode: " + modeResult;
+}  
+function calculateRange() {
+
+  const input = document.getElementById("rangeInput").value;
+
+  const result = document.getElementById("rangeResult");
+
+  const numbers = input.split(",").map(Number);
+
+  if (
+    input.trim() === "" ||
+    numbers.some(number => !Number.isFinite(number))
+  ) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  const highest = Math.max(...numbers);
+  const lowest = Math.min(...numbers);
+
+  const range = highest - lowest;
+
+  result.textContent =
+    "Highest: " + highest +
+    " | Lowest: " + lowest +
+    " | Range: " + range;
+} 
+function calculateStandardDeviation() {
+
+  const input = document.getElementById("stdDevInput").value;
+
+  const result = document.getElementById("stdDevResult");
+
+  const numbers = input.split(",").map(Number);
+
+  if (
+    input.trim() === "" ||
+    numbers.some(number => !Number.isFinite(number))
+  ) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  const mean =
+    numbers.reduce((sum, number) => sum + number, 0) /
+    numbers.length;
+
+  const squaredDifferences = numbers.map(
+    number => Math.pow(number - mean, 2)
+  );
+
+  const variance =
+    squaredDifferences.reduce((sum, value) => sum + value, 0) /
+    numbers.length;
+
+  const standardDeviation = Math.sqrt(variance);
+
+  result.textContent =
+    "Mean: " + mean.toFixed(2) +
+    " | Standard Deviation: " +
+    standardDeviation.toFixed(2);
+}  
+function calculatePercentChange() {
+
+  const original = Number(
+    document.getElementById("percentOriginal").value
+  );
+
+  const newValue = Number(
+    document.getElementById("percentNew").value
+  );
+
+  const result = document.getElementById(
+    "percentChangeResult"
+  );
+
+  if (
+    document.getElementById("percentOriginal").value.trim() === "" ||
+    document.getElementById("percentNew").value.trim() === "" ||
+    !Number.isFinite(original) ||
+    !Number.isFinite(newValue)
+  ) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  if (original === 0) {
+    result.textContent =
+      "Original number cannot be zero.";
+    return;
+  }
+
+  const change = newValue - original;
+
+  const percentage = Math.abs(
+    (change / original) * 100
+  );
+
+  if (change > 0) {
+
+    result.textContent =
+      "Percentage Increase: " +
+      percentage.toFixed(2) + "%";
+
+  } else if (change < 0) {
+
+    result.textContent =
+      "Percentage Decrease: " +
+      percentage.toFixed(2) + "%";
+
+  } else {
+
+    result.textContent =
+      "No Change: 0%";
+
+  }
+}  
+function simplifyRatio() {
+
+  const aInput = document.getElementById("ratioA").value;
+  const bInput = document.getElementById("ratioB").value;
+
+  const result = document.getElementById("ratioResult");
+
+  if (
+    aInput.trim() === "" ||
+    bInput.trim() === ""
+  ) {
+    result.textContent = "Please enter both numbers.";
+    return;
+  }
+
+  const a = Number(aInput);
+  const b = Number(bInput);
+
+  if (
+    !Number.isSafeInteger(a) ||
+    !Number.isSafeInteger(b) ||
+    a < 0 ||
+    b < 0
+  ) {
+    result.textContent =
+      "Please enter non-negative whole numbers.";
+    return;
+  }
+
+  if (a === 0 && b === 0) {
+    result.textContent = "0 : 0 cannot be simplified.";
+    return;
+  }
+
+  function gcd(x, y) {
+    while (y !== 0) {
+      const temp = y;
+      y = x % y;
+      x = temp;
+    }
+    return x;
+  }
+
+  const divisor = gcd(a, b);
+
+  const first = a / divisor;
+  const second = b / divisor;
+
+  result.textContent =
+    "Simplified Ratio: " + first + " : " + second;
+}  
+function calculateGeometry() {
+
+  const shape =
+    document.getElementById("geometryShape").value;
+
+  const lengthInput =
+    document.getElementById("geometryLength").value;
+
+  const widthInput =
+    document.getElementById("geometryWidth").value;
+
+  const result =
+    document.getElementById("geometryResult");
+
+  if (lengthInput.trim() === "") {
+    result.textContent = "Please enter a valid measurement.";
+    return;
+  }
+
+  const length = Number(lengthInput);
+  const width = Number(widthInput);
+
+  if (!Number.isFinite(length) || length <= 0) {
+    result.textContent = "Measurement must be greater than zero.";
+    return;
+  }
+
+  let area;
+  let perimeter;
+
+  if (shape === "square") {
+
+    area = length * length;
+    perimeter = 4 * length;
+
+  } else if (shape === "rectangle") {
+
+    if (
+      widthInput.trim() === "" ||
+      !Number.isFinite(width) ||
+      width <= 0
+    ) {
+      result.textContent = "Please enter a valid width.";
+      return;
+    }
+
+    area = length * width;
+    perimeter = 2 * (length + width);
+
+  } else if (shape === "circle") {
+
+    area = Math.PI * length * length;
+    perimeter = 2 * Math.PI * length;
+
+  }
+
+  result.textContent =
+    "Area: " + area.toFixed(2) +
+    " | Perimeter / Circumference: " +
+    perimeter.toFixed(2);
+}  
+function solveQuadratic() {
+
+  const aInput = document.getElementById("quadA").value;
+  const bInput = document.getElementById("quadB").value;
+  const cInput = document.getElementById("quadC").value;
+
+  const result = document.getElementById("quadraticResult");
+
+  if (
+    aInput.trim() === "" ||
+    bInput.trim() === "" ||
+    cInput.trim() === ""
+  ) {
+    result.textContent = "Please enter all three coefficients.";
+    return;
+  }
+
+  const a = Number(aInput);
+  const b = Number(bInput);
+  const c = Number(cInput);
+
+  if (
+    !Number.isFinite(a) ||
+    !Number.isFinite(b) ||
+    !Number.isFinite(c)
+  ) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  if (a === 0) {
+    result.textContent = "Coefficient a cannot be zero.";
+    return;
+  }
+
+  const discriminant = b * b - 4 * a * c;
+
+  if (discriminant > 0) {
+
+    const x1 = (-b + Math.sqrt(discriminant)) / (2 * a);
+    const x2 = (-b - Math.sqrt(discriminant)) / (2 * a);
+
+    result.textContent =
+      "Two real solutions: x1 = " +
+      x1.toFixed(4) +
+      ", x2 = " +
+      x2.toFixed(4);
+
+  } else if (discriminant === 0) {
+
+    const x = -b / (2 * a);
+
+    result.textContent =
+      "One repeated real solution: x = " +
+      x.toFixed(4);
+
+  } else {
+
+    const realPart = -b / (2 * a);
+    const imaginaryPart =
+      Math.sqrt(-discriminant) / Math.abs(2 * a);
+
+    result.textContent =
+      "Complex solutions: x1 = " +
+      realPart.toFixed(4) + " + " +
+      imaginaryPart.toFixed(4) + "i" +
+      ", x2 = " +
+      realPart.toFixed(4) + " - " +
+      imaginaryPart.toFixed(4) + "i";
+
+  }
+} 
+function solveLinearEquation() {
+
+  const aInput = document.getElementById("linearA").value;
+  const bInput = document.getElementById("linearB").value;
+  const cInput = document.getElementById("linearC").value;
+
+  const result = document.getElementById("linearResult");
+
+  if (
+    aInput.trim() === "" ||
+    bInput.trim() === "" ||
+    cInput.trim() === ""
+  ) {
+    result.textContent = "Please enter all coefficients.";
+    return;
+  }
+
+  const a = Number(aInput);
+  const b = Number(bInput);
+  const c = Number(cInput);
+
+  if (
+    !Number.isFinite(a) ||
+    !Number.isFinite(b) ||
+    !Number.isFinite(c)
+  ) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  if (a === 0) {
+
+    if (b === c) {
+      result.textContent = "Infinite solutions.";
+    } else {
+      result.textContent = "No solution.";
+    }
+
+    return;
+  }
+
+  const x = (c - b) / a;
+
+  result.textContent =
+    "Solution: x = " + x.toFixed(4);
+} 
+function calculateTriangle() {
+
+  const base = document.getElementById("triangleBase").value;
+  const height = document.getElementById("triangleHeight").value;
+
+  const sideA = document.getElementById("triangleSideA").value;
+  const sideB = document.getElementById("triangleSideB").value;
+  const sideC = document.getElementById("triangleSideC").value;
+
+  const result = document.getElementById("triangleResult");
+
+  if (
+    base.trim() === "" ||
+    height.trim() === "" ||
+    sideA.trim() === "" ||
+    sideB.trim() === "" ||
+    sideC.trim() === ""
+  ) {
+    result.textContent = "Please enter all measurements.";
+    return;
+  }
+
+  const b = Number(base);
+  const h = Number(height);
+  const a = Number(sideA);
+  const sB = Number(sideB);
+  const c = Number(sideC);
+
+  if (
+    ![b, h, a, sB, c].every(Number.isFinite) ||
+    [b, h, a, sB, c].some(value => value <= 0)
+  ) {
+    result.textContent = "All measurements must be greater than zero.";
+    return;
+  }
+
+  if (
+    a + sB <= c ||
+    a + c <= sB ||
+    sB + c <= a
+  ) {
+    result.textContent = "These three sides cannot form a triangle.";
+    return;
+  }
+
+  const area = (b * h) / 2;
+  const perimeter = a + sB + c;
+
+  result.textContent =
+    "Area: " + area.toFixed(2) +
+    " | Perimeter: " + perimeter.toFixed(2);
+}  
+function calculateStatistics() {
+
+  const input =
+    document.getElementById("statisticsInput").value;
+
+  const result =
+    document.getElementById("statisticsResult");
+
+  if (input.trim() === "") {
+    result.textContent = "Please enter numbers.";
+    return;
+  }
+
+  const numbers = input.split(",").map(Number);
+
+  if (numbers.some(number => !Number.isFinite(number))) {
+    result.textContent = "Please enter valid numbers.";
+    return;
+  }
+
+  const count = numbers.length;
+
+  const sum = numbers.reduce(
+    (total, number) => total + number, 0
+  );
+
+  const mean = sum / count;
+
+  const minimum = Math.min(...numbers);
+
+  const maximum = Math.max(...numbers);
+
+  result.innerHTML =
+    "Count: " + count + "<br>" +
+    "Sum: " + sum + "<br>" +
+    "Mean: " + mean.toFixed(2) + "<br>" +
+    "Minimum: " + minimum + "<br>" +
+    "Maximum: " + maximum;
+}  
+function calculateInterest() {
+
+  const principalInput =
+    document.getElementById("interestPrincipal").value;
+
+  const rateInput =
+    document.getElementById("interestRate").value;
+
+  const timeInput =
+    document.getElementById("interestTime").value;
+
+  const frequency =
+    Number(document.getElementById("compoundFrequency").value);
+
+  const result =
+    document.getElementById("interestResult");
+
+  if (
+    principalInput.trim() === "" ||
+    rateInput.trim() === "" ||
+    timeInput.trim() === ""
+  ) {
+    result.textContent = "Please enter all values.";
+    return;
+  }
+
+  const principal = Number(principalInput);
+  const rate = Number(rateInput);
+  const time = Number(timeInput);
+
+  if (
+    ![principal, rate, time].every(Number.isFinite) ||
+    principal <= 0 ||
+    rate < 0 ||
+    time < 0
+  ) {
+    result.textContent = "Please enter valid values.";
+    return;
+  }
+
+  // Simple Interest
+  const simpleInterest =
+    principal * rate * time / 100;
+
+  const simpleTotal =
+    principal + simpleInterest;
+
+  // Compound Interest
+  const compoundTotal =
+    principal * Math.pow(
+      1 + rate / (100 * frequency),
+      frequency * time
+    );
+
+  const compoundInterest =
+    compoundTotal - principal;
+
+  result.innerHTML =
+    "<strong>Simple Interest</strong><br>" +
+    "Interest: " + simpleInterest.toFixed(2) + "<br>" +
+    "Total Amount: " + simpleTotal.toFixed(2) +
+    "<br><br>" +
+    "<strong>Compound Interest</strong><br>" +
+    "Interest: " + compoundInterest.toFixed(2) + "<br>" +
+    "Total Amount: " + compoundTotal.toFixed(2);
+}  
+function calculateDiscount() {
+
+  const priceInput =
+    document.getElementById("discountPrice").value;
+
+  const percentInput =
+    document.getElementById("discountPercent").value;
+
+  const result =
+    document.getElementById("discountResult");
+
+  if (
+    priceInput.trim() === "" ||
+    percentInput.trim() === ""
+  ) {
+    result.textContent = "Please enter all values.";
+    return;
+  }
+
+  const price = Number(priceInput);
+  const percent = Number(percentInput);
+
+  if (
+    !Number.isFinite(price) ||
+    !Number.isFinite(percent) ||
+    price < 0 ||
+    percent < 0 ||
+    percent > 100
+  ) {
+    result.textContent = "Enter a valid price and discount (0–100%).";
+    return;
+  }
+
+  const discountAmount = price * percent / 100;
+
+  const finalPrice = price - discountAmount;
+
+  result.innerHTML =
+    "Original Price: " + price.toFixed(2) + "<br>" +
+    "Discount Amount: " + discountAmount.toFixed(2) + "<br>" +
+    "Final Price: " + finalPrice.toFixed(2);
+}  
+function calculateProfitLoss() {
+
+  const costInput =
+    document.getElementById("costPrice").value;
+
+  const sellingInput =
+    document.getElementById("sellingPrice").value;
+
+  const result =
+    document.getElementById("profitLossResult");
+
+  if (
+    costInput.trim() === "" ||
+    sellingInput.trim() === ""
+  ) {
+    result.textContent = "Please enter both prices.";
+    return;
+  }
+
+  const cost = Number(costInput);
+  const selling = Number(sellingInput);
+
+  if (
+    !Number.isFinite(cost) ||
+    !Number.isFinite(selling) ||
+    cost <= 0 ||
+    selling < 0
+  ) {
+    result.textContent = "Please enter valid prices.";
+    return;
+  }
+
+  const difference = selling - cost;
+
+  const percentage =
+    Math.abs(difference / cost) * 100;
+
+  if (difference > 0) {
+
+    result.innerHTML =
+      "Status: Profit<br>" +
+      "Profit Amount: " + difference.toFixed(2) + "<br>" +
+      "Profit Percentage: " + percentage.toFixed(2) + "%";
+
+  } else if (difference < 0) {
+
+    result.innerHTML =
+      "Status: Loss<br>" +
+      "Loss Amount: " + Math.abs(difference).toFixed(2) + "<br>" +
+      "Loss Percentage: " + percentage.toFixed(2) + "%";
+
+  } else {
+
+    result.innerHTML =
+      "Status: No Profit, No Loss<br>" +
+      "Difference: 0";
+
+  }
+}  
+function calculateAge() {
+
+  const birthInput =
+    document.getElementById("birthDateInput").value;
+
+  const result =
+    document.getElementById("ageResult");
+
+  if (birthInput === "") {
+    result.textContent = "Please select your date of birth.";
+    return;
+  }
+
+  const birthDate = new Date(birthInput + "T00:00:00");
+
+  const today = new Date();
+
+  if (birthDate > today) {
+    result.textContent = "Birth date cannot be in the future.";
+    return;
+  }
+
+  let years = today.getFullYear() - birthDate.getFullYear();
+
+  let months = today.getMonth() - birthDate.getMonth();
+
+  let days = today.getDate() - birthDate.getDate();
+
+  if (days < 0) {
+    months--;
+
+    const previousMonthDays = new Date(
+      today.getFullYear(),
+      today.getMonth(),
+      0
+    ).getDate();
+
+    days += previousMonthDays;
+  }
+
+  if (months < 0) {
+    years--;
+    months += 12;
+  }
+
+  result.innerHTML =
+    "Your Age:<br>" +
+    "Years: " + years + "<br>" +
+    "Months: " + months + "<br>" +
+    "Days: " + days;
+}  
+function calculateTime() {
+
+  const result = document.getElementById("timeResult");
+
+  const ids = [
+    "timeHour1",
+    "timeMinute1",
+    "timeSecond1",
+    "timeHour2",
+    "timeMinute2",
+    "timeSecond2"
+  ];
+
+  const values = ids.map(id =>
+    document.getElementById(id).value
+  );
+
+  if (values.some(value => value.trim() === "")) {
+    result.textContent = "Please enter all time values.";
+    return;
+  }
+
+  const [h1, m1, s1, h2, m2, s2] =
+    values.map(Number);
+
+  if (
+    !values.every(value => Number.isFinite(Number(value))) ||
+    [h1, m1, s1, h2, m2, s2].some(value => value < 0) ||
+    m1 > 59 || m2 > 59 ||
+    s1 > 59 || s2 > 59
+  ) {
+    result.textContent = "Please enter valid time values.";
+    return;
+  }
+
+  const firstTotal = h1 * 3600 + m1 * 60 + s1;
+  const secondTotal = h2 * 3600 + m2 * 60 + s2;
+
+  const operation =
+    document.getElementById("timeOperation").value;
+
+  let total;
+
+  if (operation === "add") {
+    total = firstTotal + secondTotal;
+  } else {
+    total = firstTotal - secondTotal;
+  }
+
+  const sign = total < 0 ? "-" : "";
+
+  total = Math.abs(total);
+
+  const hours = Math.floor(total / 3600);
+  const minutes = Math.floor((total % 3600) / 60);
+  const seconds = total % 60;
+
+  result.textContent =
+    "Result: " + sign +
+    hours + " Hours, " +
+    minutes + " Minutes, " +
+    seconds + " Seconds";
+} 
+function updateUnitOptions() {
+
+  const category = document.getElementById("unitCategory").value;
+
+  const from = document.getElementById("unitFrom");
+  const to = document.getElementById("unitTo");
+
+  const units = {
+    length: [
+      ["meter", "Meter (m)"],
+      ["kilometer", "Kilometer (km)"],
+      ["centimeter", "Centimeter (cm)"],
+      ["millimeter", "Millimeter (mm)"],
+      ["mile", "Mile (mi)"],
+      ["foot", "Foot (ft)"],
+      ["inch", "Inch (in)"]
+    ],
+    weight: [
+      ["kilogram", "Kilogram (kg)"],
+      ["gram", "Gram (g)"],
+      ["milligram", "Milligram (mg)"],
+      ["pound", "Pound (lb)"],
+      ["ounce", "Ounce (oz)"]
+    ],
+    temperature: [
+      ["celsius", "Celsius (°C)"],
+      ["fahrenheit", "Fahrenheit (°F)"],
+      ["kelvin", "Kelvin (K)"]
+    ]
+  };
+
+  from.innerHTML = "";
+  to.innerHTML = "";
+
+  units[category].forEach(unit => {
+
+    const option1 = document.createElement("option");
+    option1.value = unit[0];
+    option1.textContent = unit[1];
+
+    const option2 = document.createElement("option");
+    option2.value = unit[0];
+    option2.textContent = unit[1];
+
+    from.appendChild(option1);
+    to.appendChild(option2);
+
+  });
+
+  if (category === "length") {
+    to.value = "kilometer";
+  } else if (category === "weight") {
+    to.value = "gram";
+  } else {
+    to.value = "fahrenheit";
+  }
+}
+
+
+function convertUnit() {
+
+  const valueInput = document.getElementById("unitValue").value;
+  const category = document.getElementById("unitCategory").value;
+  const from = document.getElementById("unitFrom").value;
+  const to = document.getElementById("unitTo").value;
+  const result = document.getElementById("unitResult");
+
+  if (valueInput.trim() === "") {
+    result.textContent = "Please enter a value.";
+    return;
+  }
+
+  const value = Number(valueInput);
+
+  if (!Number.isFinite(value)) {
+    result.textContent = "Please enter a valid number.";
+    return;
+  }
+
+  let converted;
+
+  if (category === "length") {
+
+    const factors = {
+      meter: 1,
+      kilometer: 1000,
+      centimeter: 0.01,
+      millimeter: 0.001,
+      mile: 1609.344,
+      foot: 0.3048,
+      inch: 0.0254
+    };
+
+    converted = value * factors[from] / factors[to];
+
+  } else if (category === "weight") {
+
+    const factors = {
+      kilogram: 1,
+      gram: 0.001,
+      milligram: 0.000001,
+      pound: 0.45359237,
+      ounce: 0.028349523125
+    };
+
+    converted = value * factors[from] / factors[to];
+
+  } else {
+
+    let celsius;
+
+    if (from === "celsius") {
+      celsius = value;
+    } else if (from === "fahrenheit") {
+      celsius = (value - 32) * 5 / 9;
+    } else {
+      celsius = value - 273.15;
+    }
+
+    if (to === "celsius") {
+      converted = celsius;
+    } else if (to === "fahrenheit") {
+      converted = celsius * 9 / 5 + 32;
+    } else {
+      converted = celsius + 273.15;
+    }
+  }
+
+  result.textContent =
+    "Converted Result: " + converted.toFixed(6);
+}
+
+updateUnitOptions(); 
+ function convertScientificNotation() {
+
+  const input = document.getElementById("scientificNumber").value;
+  const result = document.getElementById("scientificNotationResult");
+
+  if (input.trim() === "") {
+    result.textContent = "Please enter a number.";
+    return;
+  }
+
+  const number = Number(input);
+
+  if (!Number.isFinite(number)) {
+    result.textContent = "Invalid number.";
+    return;
+  }
+
+  if (number === 0) {
+    result.textContent = "Result: 0";
+    return;
+  }
+
+  const scientific = number.toExponential(6);
+
+  const parts = scientific.split("e");
+
+  const coefficient = Number(parts[0]);
+  const exponent = Number(parts[1]);
+
+  result.textContent =
+    coefficient + " × 10^" + exponent;
+} 
 </script>
 
 </body>
